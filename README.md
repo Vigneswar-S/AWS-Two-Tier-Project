@@ -88,3 +88,21 @@ AWS-Two-Tier-Project/
 ## Project Status
 
 Completed – Hands-on AWS infrastructure and web application deployment project.
+
+## Architecture Diagram
+
+
+## Project Resources
+
+### Architecture Diagram
+
+![AWS Architecture](architecture/aws-architecture.png)
+
+### Application Files
+
+- [First Web Page – index.html](application/index.html)
+- [Second Web Page – page2.html](application/page2.html)
+
+### Documentation
+
+- [AWS Implementation Steps](documentation/aws-implementation-steps.md)
