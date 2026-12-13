@@ -38,3 +38,21 @@ Completed – Hands-on AWS implementation.
 ## Architecture Diagram
 
 ![AWS Architecture](architecture/aws-architecture.png)
+
+
+## Application Details
+
+The project includes two simple HTML web pages hosted on separate Amazon EC2 instances.
+
+- **index.html:** Displays the first web page with a blue theme (Server 1).
+- **page2.html:** Displays the second web page with a pink theme (Server 2).
+
+Both pages demonstrate how an Application Load Balancer distributes incoming traffic across multiple EC2 instances managed by an Auto Scaling Group.
+
+## Application Structure
+
+```text
+application/
+├── index.html
+└── page2.html
+```
