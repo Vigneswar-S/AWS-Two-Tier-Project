@@ -56,3 +56,24 @@ application/
 ├── index.html
 └── page2.html
 ```
+
+## Prerequisites
+
+- AWS Account
+- Basic understanding of AWS networking and EC2
+- SSH client (PowerShell or Git Bash)
+- EC2 Key Pair (.pem file)
+- Basic HTML knowledge
+
+## Technologies Used
+
+- Amazon VPC
+- Amazon EC2
+- Internet Gateway
+- NAT Gateway
+- Elastic IP
+- Bastion Host
+- Auto Scaling Group
+- Application Load Balancer
+- HTML and CSS
+- Git and GitHub
