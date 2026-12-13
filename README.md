@@ -34,3 +34,7 @@ Designed and deployed a highly available web application infrastructure using AW
 
 ## Project Status
 Completed – Hands-on AWS implementation.
+
+## Architecture Diagram
+
+![AWS Architecture](architecture/aws-architecture.png)
